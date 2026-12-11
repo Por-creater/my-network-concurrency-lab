@@ -48,14 +48,17 @@ python Asynchronous/Asynchronous.py
 ### 🔴 แบบฝึกหัดที่ 1: Multithreading
 เป็นการใช้ไลบรารี ``threading`` ในการเริ่มดาวน์โหลดหน้าเว็บต่างๆ พร้อมกันในเวลาเดียว โดยไม่ต้องรอให้อีกงานเสร็จสิ้นก่อน
 
-**ภาพผลลัพธ์การรัน:** ![ผลลัพธ์ Multithreading](Picture/pic1.png)
+**ภาพผลลัพธ์การรัน:**<img width="953" height="844" alt="pic1" src="https://github.com/user-attachments/assets/2a511754-d327-427e-a6ff-725ab30089da" />
+
 
 คำอธิบายภาพ: จากภาพด้านบน จะสังเกตเห็นว่าการพิมพ์ข้อความ ``Starting download`` สำหรับทุก URL เกิดขึ้นไม่เรียงกันทันที ซึ่งแสดงให้เห็นว่า Threads ได้ทำหน้าที่ที่ทำงานขนานกันไปพร้อมๆ กัน
 
 ### 🔵 แบบฝึกหัดที่ 2: Asynchronous Programming (Asyncio)
 เป็นการพัฒนาแบบไม่ยิงโครนัส โดยการนำไลบรารี ``asyncio`` และ ``aiohttp`` เข้าช่วยจัดการงานที่ต้องรอข้อมูลเครือข่ายโดยใช้ทรัพยากรระบบน้อยกว่าการใช้ Thread
 
-**ภาพผลลัพธ์การรัน:** ![ผลลัพธ์ Asynchronous](Picture/pic2.png/Picture/pic3.png)
+**ภาพผลลัพธ์การรัน:** <img width="1911" height="1079" alt="pic3" src="https://github.com/user-attachments/assets/3fb06c60-3416-42ca-8a34-c14b14566478" />
+<img width="1912" height="1079" alt="pic2" src="https://github.com/user-attachments/assets/ac4fcdda-aa41-4504-92bb-42f766678f62" />
+
 
 คำอธิบายภาพ: โปรแกรมสามารถรันงานพร้อมกันได้โดยทำงานภายใต้ Event Loop ตัวเดียว ช่วยลดภาระการจัดสรรหน่วยความจำและ CPU ประสิทธิภาพสูงกว่าในการทำงานระดับที่ปริมาณ connection สูง
 "@ | Set-Content README.md
